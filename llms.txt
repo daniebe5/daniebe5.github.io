@@ -49,3 +49,7 @@
 - כיסוי למצלמת רשת: https://daniebe5.github.io/webcam-privacy-cover/
 - כיסוי לראש מברשת שיניים חשמלית: https://daniebe5.github.io/electric-toothbrush-head-cover/
 - כיסוי לברז חיצוני נגד קיפאון: https://daniebe5.github.io/outdoor-faucet-anti-freeze-cover/
+- כיסוי לטוסטר: https://daniebe5.github.io/toaster-cover/
+- כיסוי למכונת קפה: https://daniebe5.github.io/coffee-machine-cover/
+- כיסוי למדפסת: https://daniebe5.github.io/printer-dust-cover/
+- כיסוי למטחנת קפה: https://daniebe5.github.io/coffee-grinder-cover/
